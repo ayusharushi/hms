@@ -1,0 +1,35 @@
+// Add this section to Profile.jsx after line 205 (after the consultation fee div, before the closing fragment </> on line 206)
+
+{/* Digital Signature Upload */}
+<div className="input-group" style={{ gridColumn: 'span 2' }}>
+    <label style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px' }}>
+        <ImageIcon size={16} /> Digital Signature
+    </label>
+    <div style={{ display: 'flex', gap: '20px', alignItems: 'flex-start', flexWrap: 'wrap' }}>
+        <div style={{ flex: 1, minWidth: '250px' }}>
+            <label htmlFor="signature-upload" className="btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', cursor: 'pointer', padding: '10px 20px' }}>
+                <Upload size={16} /> Upload Signature
+            </label>
+            <input
+                id="signature-upload"
+                type="file"
+                accept="image/*"
+                onChange={handleSignatureUpload}
+                style={{ display: 'none' }}
+            />
+            <p style={{ fontSize: '0.8rem', color: 'var(--text-dim)', marginTop: '8px' }}>
+                Upload a clear image of your signature (PNG, JPG - Max 2MB)
+            </p>
+        </div>
+        {signaturePreview && (
+            <div style={{ padding: '15px', background: 'white', borderRadius: '8px', border: '1px solid var(--border)' }}>
+                <p style={{ fontSize: '0.75rem', color: '#666', marginBottom: '8px' }}>Preview:</p>
+                <img 
+                    src={signaturePreview} 
+                    alt="Signature" 
+                    style={{ maxWidth: '200px', maxHeight: '80px', display: 'block' }}
+                />
+            </div>
+        )}
+    </div>
+</div>

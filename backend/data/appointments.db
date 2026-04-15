@@ -1,0 +1,3 @@
+{"patient":"un7wZBwEtCI0KvGV","doctor":"OycIMZEv8KabiCS8","date":"2026-04-10","timeSlot":"11:30","reason":"xyz","status":"Confirmed","hospitalId":"OMysxPNhGqqeGR0b","createdAt":{"$$date":1775808983714},"_id":"0s2L4B3ycflHBPDz"}
+{"patient":"un7wZBwEtCI0KvGV","doctor":"OycIMZEv8KabiCS8","date":"2026-04-11","timeSlot":"10:30","reason":"heart attack","status":"Confirmed","hospitalId":"OMysxPNhGqqeGR0b","createdAt":{"$$date":1775808755152},"_id":"l0Dy9YyhB4vha6m3"}
+{"patient":"un7wZBwEtCI0KvGV","doctor":"OycIMZEv8KabiCS8","date":"2026-04-10","timeSlot":"14:00","reason":"cfvbg","status":"Confirmed","hospitalId":"OMysxPNhGqqeGR0b","createdAt":{"$$date":1775809137291},"_id":"ndvH4J03kXHpV95R"}
